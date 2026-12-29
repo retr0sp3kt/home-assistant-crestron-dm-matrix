@@ -1,0 +1,1210 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Crestron DM Matrix",
+        "description": "Home Assistant listens on this port and the RMC3 connects to it. It must match the port in the RMC3 program.",
+        "data": {
+          "port": "Port"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Crestron Matrix",
+        "menu_options": {
+          "inputs": "Inputs",
+          "outputs": "Outputs",
+          "rooms": "Rooms",
+          "health": "Health check",
+          "save": "Save and close"
+        },
+        "description": "Pick a page. Each page brings you back here; nothing is stored until Save and close.\n\n{changes}{usb}"
+      },
+      "inputs": {
+        "title": "Inputs",
+        "description": "Each input shows the card the RMC3 program reports in that slot; empty slots aren't listed. Only enabled inputs are offered as sources. Buttons are sent to the source over HDMI-CEC: play, pause, stop, previous and next go on its media player, the rest become separate button entities. Audio only: for a card with no video wired (such as analog audio in), the card makes its own black picture, so receivers and TVs accept the audio over HDMI.",
+        "sections": {
+          "in_1": {
+            "name": "{in_1}",
+            "data": {
+              "enabled_1": "Input 1 enabled",
+              "input_1": "Input 1 name",
+              "buttons_1": "Input 1 buttons",
+              "audio_only_1": "Input 1 audio only (show a picture)",
+              "player_1": "Input 1 source player (optional)",
+              "info_1": "Input 1 now playing from (optional)",
+              "trim_1": "Input 1 volume trim",
+              "usb_1": "Input 1 use USB"
+            },
+            "data_description": {
+              "usb_1": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_1": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_1": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_1": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_2": {
+            "name": "{in_2}",
+            "data": {
+              "enabled_2": "Input 2 enabled",
+              "input_2": "Input 2 name",
+              "buttons_2": "Input 2 buttons",
+              "audio_only_2": "Input 2 audio only (show a picture)",
+              "player_2": "Input 2 source player (optional)",
+              "info_2": "Input 2 now playing from (optional)",
+              "trim_2": "Input 2 volume trim",
+              "usb_2": "Input 2 use USB"
+            },
+            "data_description": {
+              "usb_2": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_2": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_2": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_2": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_3": {
+            "name": "{in_3}",
+            "data": {
+              "enabled_3": "Input 3 enabled",
+              "input_3": "Input 3 name",
+              "buttons_3": "Input 3 buttons",
+              "audio_only_3": "Input 3 audio only (show a picture)",
+              "player_3": "Input 3 source player (optional)",
+              "info_3": "Input 3 now playing from (optional)",
+              "trim_3": "Input 3 volume trim",
+              "usb_3": "Input 3 use USB"
+            },
+            "data_description": {
+              "usb_3": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_3": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_3": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_3": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_4": {
+            "name": "{in_4}",
+            "data": {
+              "enabled_4": "Input 4 enabled",
+              "input_4": "Input 4 name",
+              "buttons_4": "Input 4 buttons",
+              "audio_only_4": "Input 4 audio only (show a picture)",
+              "player_4": "Input 4 source player (optional)",
+              "info_4": "Input 4 now playing from (optional)",
+              "trim_4": "Input 4 volume trim",
+              "usb_4": "Input 4 use USB"
+            },
+            "data_description": {
+              "usb_4": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_4": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_4": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_4": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_5": {
+            "name": "{in_5}",
+            "data": {
+              "enabled_5": "Input 5 enabled",
+              "input_5": "Input 5 name",
+              "buttons_5": "Input 5 buttons",
+              "audio_only_5": "Input 5 audio only (show a picture)",
+              "player_5": "Input 5 source player (optional)",
+              "info_5": "Input 5 now playing from (optional)",
+              "trim_5": "Input 5 volume trim",
+              "usb_5": "Input 5 use USB"
+            },
+            "data_description": {
+              "usb_5": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_5": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_5": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_5": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_6": {
+            "name": "{in_6}",
+            "data": {
+              "enabled_6": "Input 6 enabled",
+              "input_6": "Input 6 name",
+              "buttons_6": "Input 6 buttons",
+              "audio_only_6": "Input 6 audio only (show a picture)",
+              "player_6": "Input 6 source player (optional)",
+              "info_6": "Input 6 now playing from (optional)",
+              "trim_6": "Input 6 volume trim",
+              "usb_6": "Input 6 use USB"
+            },
+            "data_description": {
+              "usb_6": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_6": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_6": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_6": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_7": {
+            "name": "{in_7}",
+            "data": {
+              "enabled_7": "Input 7 enabled",
+              "input_7": "Input 7 name",
+              "buttons_7": "Input 7 buttons",
+              "audio_only_7": "Input 7 audio only (show a picture)",
+              "player_7": "Input 7 source player (optional)",
+              "info_7": "Input 7 now playing from (optional)",
+              "trim_7": "Input 7 volume trim",
+              "usb_7": "Input 7 use USB"
+            },
+            "data_description": {
+              "usb_7": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_7": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_7": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_7": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_8": {
+            "name": "{in_8}",
+            "data": {
+              "enabled_8": "Input 8 enabled",
+              "input_8": "Input 8 name",
+              "buttons_8": "Input 8 buttons",
+              "audio_only_8": "Input 8 audio only (show a picture)",
+              "player_8": "Input 8 source player (optional)",
+              "info_8": "Input 8 now playing from (optional)",
+              "trim_8": "Input 8 volume trim",
+              "usb_8": "Input 8 use USB"
+            },
+            "data_description": {
+              "usb_8": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_8": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_8": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_8": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_9": {
+            "name": "{in_9}",
+            "data": {
+              "enabled_9": "Input 9 enabled",
+              "input_9": "Input 9 name",
+              "buttons_9": "Input 9 buttons",
+              "audio_only_9": "Input 9 audio only (show a picture)",
+              "player_9": "Input 9 source player (optional)",
+              "info_9": "Input 9 now playing from (optional)",
+              "trim_9": "Input 9 volume trim",
+              "usb_9": "Input 9 use USB"
+            },
+            "data_description": {
+              "usb_9": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_9": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_9": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_9": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_10": {
+            "name": "{in_10}",
+            "data": {
+              "enabled_10": "Input 10 enabled",
+              "input_10": "Input 10 name",
+              "buttons_10": "Input 10 buttons",
+              "audio_only_10": "Input 10 audio only (show a picture)",
+              "player_10": "Input 10 source player (optional)",
+              "info_10": "Input 10 now playing from (optional)",
+              "trim_10": "Input 10 volume trim",
+              "usb_10": "Input 10 use USB"
+            },
+            "data_description": {
+              "usb_10": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_10": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_10": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_10": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_11": {
+            "name": "{in_11}",
+            "data": {
+              "enabled_11": "Input 11 enabled",
+              "input_11": "Input 11 name",
+              "buttons_11": "Input 11 buttons",
+              "audio_only_11": "Input 11 audio only (show a picture)",
+              "player_11": "Input 11 source player (optional)",
+              "info_11": "Input 11 now playing from (optional)",
+              "trim_11": "Input 11 volume trim",
+              "usb_11": "Input 11 use USB"
+            },
+            "data_description": {
+              "usb_11": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_11": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_11": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_11": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_12": {
+            "name": "{in_12}",
+            "data": {
+              "enabled_12": "Input 12 enabled",
+              "input_12": "Input 12 name",
+              "buttons_12": "Input 12 buttons",
+              "audio_only_12": "Input 12 audio only (show a picture)",
+              "player_12": "Input 12 source player (optional)",
+              "info_12": "Input 12 now playing from (optional)",
+              "trim_12": "Input 12 volume trim",
+              "usb_12": "Input 12 use USB"
+            },
+            "data_description": {
+              "usb_12": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_12": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_12": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_12": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_13": {
+            "name": "{in_13}",
+            "data": {
+              "enabled_13": "Input 13 enabled",
+              "input_13": "Input 13 name",
+              "buttons_13": "Input 13 buttons",
+              "audio_only_13": "Input 13 audio only (show a picture)",
+              "player_13": "Input 13 source player (optional)",
+              "info_13": "Input 13 now playing from (optional)",
+              "trim_13": "Input 13 volume trim",
+              "usb_13": "Input 13 use USB"
+            },
+            "data_description": {
+              "usb_13": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_13": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_13": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_13": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_14": {
+            "name": "{in_14}",
+            "data": {
+              "enabled_14": "Input 14 enabled",
+              "input_14": "Input 14 name",
+              "buttons_14": "Input 14 buttons",
+              "audio_only_14": "Input 14 audio only (show a picture)",
+              "player_14": "Input 14 source player (optional)",
+              "info_14": "Input 14 now playing from (optional)",
+              "trim_14": "Input 14 volume trim",
+              "usb_14": "Input 14 use USB"
+            },
+            "data_description": {
+              "usb_14": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_14": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_14": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_14": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_15": {
+            "name": "{in_15}",
+            "data": {
+              "enabled_15": "Input 15 enabled",
+              "input_15": "Input 15 name",
+              "buttons_15": "Input 15 buttons",
+              "audio_only_15": "Input 15 audio only (show a picture)",
+              "player_15": "Input 15 source player (optional)",
+              "info_15": "Input 15 now playing from (optional)",
+              "trim_15": "Input 15 volume trim",
+              "usb_15": "Input 15 use USB"
+            },
+            "data_description": {
+              "usb_15": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_15": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_15": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_15": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_16": {
+            "name": "{in_16}",
+            "data": {
+              "enabled_16": "Input 16 enabled",
+              "input_16": "Input 16 name",
+              "buttons_16": "Input 16 buttons",
+              "audio_only_16": "Input 16 audio only (show a picture)",
+              "player_16": "Input 16 source player (optional)",
+              "info_16": "Input 16 now playing from (optional)",
+              "trim_16": "Input 16 volume trim",
+              "usb_16": "Input 16 use USB"
+            },
+            "data_description": {
+              "usb_16": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_16": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_16": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_16": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_17": {
+            "name": "{in_17}",
+            "data": {
+              "enabled_17": "Input 17 enabled",
+              "input_17": "Input 17 name",
+              "buttons_17": "Input 17 buttons",
+              "audio_only_17": "Input 17 audio only (show a picture)",
+              "player_17": "Input 17 source player (optional)",
+              "info_17": "Input 17 now playing from (optional)",
+              "trim_17": "Input 17 volume trim",
+              "usb_17": "Input 17 use USB"
+            },
+            "data_description": {
+              "usb_17": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_17": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_17": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_17": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_18": {
+            "name": "{in_18}",
+            "data": {
+              "enabled_18": "Input 18 enabled",
+              "input_18": "Input 18 name",
+              "buttons_18": "Input 18 buttons",
+              "audio_only_18": "Input 18 audio only (show a picture)",
+              "player_18": "Input 18 source player (optional)",
+              "info_18": "Input 18 now playing from (optional)",
+              "trim_18": "Input 18 volume trim",
+              "usb_18": "Input 18 use USB"
+            },
+            "data_description": {
+              "usb_18": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_18": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_18": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_18": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_19": {
+            "name": "{in_19}",
+            "data": {
+              "enabled_19": "Input 19 enabled",
+              "input_19": "Input 19 name",
+              "buttons_19": "Input 19 buttons",
+              "audio_only_19": "Input 19 audio only (show a picture)",
+              "player_19": "Input 19 source player (optional)",
+              "info_19": "Input 19 now playing from (optional)",
+              "trim_19": "Input 19 volume trim",
+              "usb_19": "Input 19 use USB"
+            },
+            "data_description": {
+              "usb_19": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_19": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_19": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_19": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_20": {
+            "name": "{in_20}",
+            "data": {
+              "enabled_20": "Input 20 enabled",
+              "input_20": "Input 20 name",
+              "buttons_20": "Input 20 buttons",
+              "audio_only_20": "Input 20 audio only (show a picture)",
+              "player_20": "Input 20 source player (optional)",
+              "info_20": "Input 20 now playing from (optional)",
+              "trim_20": "Input 20 volume trim",
+              "usb_20": "Input 20 use USB"
+            },
+            "data_description": {
+              "usb_20": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_20": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_20": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_20": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_21": {
+            "name": "{in_21}",
+            "data": {
+              "enabled_21": "Input 21 enabled",
+              "input_21": "Input 21 name",
+              "buttons_21": "Input 21 buttons",
+              "audio_only_21": "Input 21 audio only (show a picture)",
+              "player_21": "Input 21 source player (optional)",
+              "info_21": "Input 21 now playing from (optional)",
+              "trim_21": "Input 21 volume trim",
+              "usb_21": "Input 21 use USB"
+            },
+            "data_description": {
+              "usb_21": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_21": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_21": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_21": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_22": {
+            "name": "{in_22}",
+            "data": {
+              "enabled_22": "Input 22 enabled",
+              "input_22": "Input 22 name",
+              "buttons_22": "Input 22 buttons",
+              "audio_only_22": "Input 22 audio only (show a picture)",
+              "player_22": "Input 22 source player (optional)",
+              "info_22": "Input 22 now playing from (optional)",
+              "trim_22": "Input 22 volume trim",
+              "usb_22": "Input 22 use USB"
+            },
+            "data_description": {
+              "usb_22": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_22": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_22": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_22": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_23": {
+            "name": "{in_23}",
+            "data": {
+              "enabled_23": "Input 23 enabled",
+              "input_23": "Input 23 name",
+              "buttons_23": "Input 23 buttons",
+              "audio_only_23": "Input 23 audio only (show a picture)",
+              "player_23": "Input 23 source player (optional)",
+              "info_23": "Input 23 now playing from (optional)",
+              "trim_23": "Input 23 volume trim",
+              "usb_23": "Input 23 use USB"
+            },
+            "data_description": {
+              "usb_23": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_23": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_23": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_23": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_24": {
+            "name": "{in_24}",
+            "data": {
+              "enabled_24": "Input 24 enabled",
+              "input_24": "Input 24 name",
+              "buttons_24": "Input 24 buttons",
+              "audio_only_24": "Input 24 audio only (show a picture)",
+              "player_24": "Input 24 source player (optional)",
+              "info_24": "Input 24 now playing from (optional)",
+              "trim_24": "Input 24 volume trim",
+              "usb_24": "Input 24 use USB"
+            },
+            "data_description": {
+              "usb_24": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_24": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_24": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_24": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_25": {
+            "name": "{in_25}",
+            "data": {
+              "enabled_25": "Input 25 enabled",
+              "input_25": "Input 25 name",
+              "buttons_25": "Input 25 buttons",
+              "audio_only_25": "Input 25 audio only (show a picture)",
+              "player_25": "Input 25 source player (optional)",
+              "info_25": "Input 25 now playing from (optional)",
+              "trim_25": "Input 25 volume trim",
+              "usb_25": "Input 25 use USB"
+            },
+            "data_description": {
+              "usb_25": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_25": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_25": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_25": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_26": {
+            "name": "{in_26}",
+            "data": {
+              "enabled_26": "Input 26 enabled",
+              "input_26": "Input 26 name",
+              "buttons_26": "Input 26 buttons",
+              "audio_only_26": "Input 26 audio only (show a picture)",
+              "player_26": "Input 26 source player (optional)",
+              "info_26": "Input 26 now playing from (optional)",
+              "trim_26": "Input 26 volume trim",
+              "usb_26": "Input 26 use USB"
+            },
+            "data_description": {
+              "usb_26": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_26": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_26": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_26": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_27": {
+            "name": "{in_27}",
+            "data": {
+              "enabled_27": "Input 27 enabled",
+              "input_27": "Input 27 name",
+              "buttons_27": "Input 27 buttons",
+              "audio_only_27": "Input 27 audio only (show a picture)",
+              "player_27": "Input 27 source player (optional)",
+              "info_27": "Input 27 now playing from (optional)",
+              "trim_27": "Input 27 volume trim",
+              "usb_27": "Input 27 use USB"
+            },
+            "data_description": {
+              "usb_27": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_27": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_27": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_27": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_28": {
+            "name": "{in_28}",
+            "data": {
+              "enabled_28": "Input 28 enabled",
+              "input_28": "Input 28 name",
+              "buttons_28": "Input 28 buttons",
+              "audio_only_28": "Input 28 audio only (show a picture)",
+              "player_28": "Input 28 source player (optional)",
+              "info_28": "Input 28 now playing from (optional)",
+              "trim_28": "Input 28 volume trim",
+              "usb_28": "Input 28 use USB"
+            },
+            "data_description": {
+              "usb_28": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_28": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_28": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_28": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_29": {
+            "name": "{in_29}",
+            "data": {
+              "enabled_29": "Input 29 enabled",
+              "input_29": "Input 29 name",
+              "buttons_29": "Input 29 buttons",
+              "audio_only_29": "Input 29 audio only (show a picture)",
+              "player_29": "Input 29 source player (optional)",
+              "info_29": "Input 29 now playing from (optional)",
+              "trim_29": "Input 29 volume trim",
+              "usb_29": "Input 29 use USB"
+            },
+            "data_description": {
+              "usb_29": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_29": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_29": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_29": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_30": {
+            "name": "{in_30}",
+            "data": {
+              "enabled_30": "Input 30 enabled",
+              "input_30": "Input 30 name",
+              "buttons_30": "Input 30 buttons",
+              "audio_only_30": "Input 30 audio only (show a picture)",
+              "player_30": "Input 30 source player (optional)",
+              "info_30": "Input 30 now playing from (optional)",
+              "trim_30": "Input 30 volume trim",
+              "usb_30": "Input 30 use USB"
+            },
+            "data_description": {
+              "usb_30": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_30": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_30": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_30": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_31": {
+            "name": "{in_31}",
+            "data": {
+              "enabled_31": "Input 31 enabled",
+              "input_31": "Input 31 name",
+              "buttons_31": "Input 31 buttons",
+              "audio_only_31": "Input 31 audio only (show a picture)",
+              "player_31": "Input 31 source player (optional)",
+              "info_31": "Input 31 now playing from (optional)",
+              "trim_31": "Input 31 volume trim",
+              "usb_31": "Input 31 use USB"
+            },
+            "data_description": {
+              "usb_31": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_31": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_31": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_31": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          },
+          "in_32": {
+            "name": "{in_32}",
+            "data": {
+              "enabled_32": "Input 32 enabled",
+              "input_32": "Input 32 name",
+              "buttons_32": "Input 32 buttons",
+              "audio_only_32": "Input 32 audio only (show a picture)",
+              "player_32": "Input 32 source player (optional)",
+              "info_32": "Input 32 now playing from (optional)",
+              "trim_32": "Input 32 volume trim",
+              "usb_32": "Input 32 use USB"
+            },
+            "data_description": {
+              "usb_32": "For a computer whose USB is plugged into this card, or into a transmitter wired to it: the keyboard paired with an output controls it while that output shows it.",
+              "player_32": "The source's own media player, such as the Sonos. Rooms show what it plays and send play and pause to it.",
+              "info_32": "A second player for the same source that knows what's playing, such as the Google TV's Google Cast player. Rooms show its title, artist, progress and playing or paused; power and buttons still go to the source player.",
+              "trim_32": "Makes this source louder (+) or quieter (-) than the others: rooms move the receiver volume by the difference when switching to it. 1 = 1 dB on a Denon."
+            }
+          }
+        }
+      },
+      "outputs": {
+        "title": "Outputs",
+        "description": "Outputs are grouped by card, as they are in the matrix; empty slots aren't listed. Only enabled outputs get controls. For each output, give a name and the HDMI socket on the TV that the matrix plugs into (2 for HDMI 2). If it goes through a receiver, give the full address, such as 1.2.0.0. If an output feeds a receiver whose own HDMI output is wired back into the matrix, give that input number, or 0 for none. Player buttons control whichever source the output is showing. Pair USB: the keyboard on that card controls the computer the output is showing.{usb}",
+        "sections": {
+          "card_33": {
+            "name": "{card_33}",
+            "data": {
+              "enabled_1": "Output 1 enabled",
+              "output_1": "Output 1 name",
+              "address_1": "Output 1 TV HDMI socket",
+              "loop_1": "Output 1 receiver returns on input (0 = none)",
+              "buttons_1": "Output 1 player buttons",
+              "resolution_1": "Output 1 resolution",
+              "usb_1": "Output 1 pair USB",
+              "enabled_2": "Output 2 enabled",
+              "output_2": "Output 2 name",
+              "address_2": "Output 2 TV HDMI socket",
+              "loop_2": "Output 2 receiver returns on input (0 = none)",
+              "buttons_2": "Output 2 player buttons",
+              "resolution_2": "Output 2 resolution",
+              "usb_2": "Output 2 pair USB"
+            },
+            "data_description": {
+              "resolution_1": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_1": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it.",
+              "resolution_2": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_2": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it."
+            }
+          },
+          "card_35": {
+            "name": "{card_35}",
+            "data": {
+              "enabled_3": "Output 3 enabled",
+              "output_3": "Output 3 name",
+              "address_3": "Output 3 TV HDMI socket",
+              "loop_3": "Output 3 receiver returns on input (0 = none)",
+              "buttons_3": "Output 3 player buttons",
+              "resolution_3": "Output 3 resolution",
+              "usb_3": "Output 3 pair USB",
+              "enabled_4": "Output 4 enabled",
+              "output_4": "Output 4 name",
+              "address_4": "Output 4 TV HDMI socket",
+              "loop_4": "Output 4 receiver returns on input (0 = none)",
+              "buttons_4": "Output 4 player buttons",
+              "resolution_4": "Output 4 resolution",
+              "usb_4": "Output 4 pair USB"
+            },
+            "data_description": {
+              "resolution_3": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_3": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it.",
+              "resolution_4": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_4": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it."
+            }
+          },
+          "card_37": {
+            "name": "{card_37}",
+            "data": {
+              "enabled_5": "Output 5 enabled",
+              "output_5": "Output 5 name",
+              "address_5": "Output 5 TV HDMI socket",
+              "loop_5": "Output 5 receiver returns on input (0 = none)",
+              "buttons_5": "Output 5 player buttons",
+              "resolution_5": "Output 5 resolution",
+              "usb_5": "Output 5 pair USB",
+              "enabled_6": "Output 6 enabled",
+              "output_6": "Output 6 name",
+              "address_6": "Output 6 TV HDMI socket",
+              "loop_6": "Output 6 receiver returns on input (0 = none)",
+              "buttons_6": "Output 6 player buttons",
+              "resolution_6": "Output 6 resolution",
+              "usb_6": "Output 6 pair USB"
+            },
+            "data_description": {
+              "resolution_5": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_5": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it.",
+              "resolution_6": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_6": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it."
+            }
+          },
+          "card_39": {
+            "name": "{card_39}",
+            "data": {
+              "enabled_7": "Output 7 enabled",
+              "output_7": "Output 7 name",
+              "address_7": "Output 7 TV HDMI socket",
+              "loop_7": "Output 7 receiver returns on input (0 = none)",
+              "buttons_7": "Output 7 player buttons",
+              "resolution_7": "Output 7 resolution",
+              "usb_7": "Output 7 pair USB",
+              "enabled_8": "Output 8 enabled",
+              "output_8": "Output 8 name",
+              "address_8": "Output 8 TV HDMI socket",
+              "loop_8": "Output 8 receiver returns on input (0 = none)",
+              "buttons_8": "Output 8 player buttons",
+              "resolution_8": "Output 8 resolution",
+              "usb_8": "Output 8 pair USB"
+            },
+            "data_description": {
+              "resolution_7": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_7": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it.",
+              "resolution_8": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_8": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it."
+            }
+          },
+          "card_41": {
+            "name": "{card_41}",
+            "data": {
+              "enabled_9": "Output 9 enabled",
+              "output_9": "Output 9 name",
+              "address_9": "Output 9 TV HDMI socket",
+              "loop_9": "Output 9 receiver returns on input (0 = none)",
+              "buttons_9": "Output 9 player buttons",
+              "resolution_9": "Output 9 resolution",
+              "usb_9": "Output 9 pair USB",
+              "enabled_10": "Output 10 enabled",
+              "output_10": "Output 10 name",
+              "address_10": "Output 10 TV HDMI socket",
+              "loop_10": "Output 10 receiver returns on input (0 = none)",
+              "buttons_10": "Output 10 player buttons",
+              "resolution_10": "Output 10 resolution",
+              "usb_10": "Output 10 pair USB"
+            },
+            "data_description": {
+              "resolution_9": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_9": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it.",
+              "resolution_10": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_10": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it."
+            }
+          },
+          "card_43": {
+            "name": "{card_43}",
+            "data": {
+              "enabled_11": "Output 11 enabled",
+              "output_11": "Output 11 name",
+              "address_11": "Output 11 TV HDMI socket",
+              "loop_11": "Output 11 receiver returns on input (0 = none)",
+              "buttons_11": "Output 11 player buttons",
+              "resolution_11": "Output 11 resolution",
+              "usb_11": "Output 11 pair USB",
+              "enabled_12": "Output 12 enabled",
+              "output_12": "Output 12 name",
+              "address_12": "Output 12 TV HDMI socket",
+              "loop_12": "Output 12 receiver returns on input (0 = none)",
+              "buttons_12": "Output 12 player buttons",
+              "resolution_12": "Output 12 resolution",
+              "usb_12": "Output 12 pair USB"
+            },
+            "data_description": {
+              "resolution_11": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_11": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it.",
+              "resolution_12": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_12": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it."
+            }
+          },
+          "card_45": {
+            "name": "{card_45}",
+            "data": {
+              "enabled_13": "Output 13 enabled",
+              "output_13": "Output 13 name",
+              "address_13": "Output 13 TV HDMI socket",
+              "loop_13": "Output 13 receiver returns on input (0 = none)",
+              "buttons_13": "Output 13 player buttons",
+              "resolution_13": "Output 13 resolution",
+              "usb_13": "Output 13 pair USB",
+              "enabled_14": "Output 14 enabled",
+              "output_14": "Output 14 name",
+              "address_14": "Output 14 TV HDMI socket",
+              "loop_14": "Output 14 receiver returns on input (0 = none)",
+              "buttons_14": "Output 14 player buttons",
+              "resolution_14": "Output 14 resolution",
+              "usb_14": "Output 14 pair USB"
+            },
+            "data_description": {
+              "resolution_13": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_13": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it.",
+              "resolution_14": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_14": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it."
+            }
+          },
+          "card_47": {
+            "name": "{card_47}",
+            "data": {
+              "enabled_15": "Output 15 enabled",
+              "output_15": "Output 15 name",
+              "address_15": "Output 15 TV HDMI socket",
+              "loop_15": "Output 15 receiver returns on input (0 = none)",
+              "buttons_15": "Output 15 player buttons",
+              "resolution_15": "Output 15 resolution",
+              "usb_15": "Output 15 pair USB",
+              "enabled_16": "Output 16 enabled",
+              "output_16": "Output 16 name",
+              "address_16": "Output 16 TV HDMI socket",
+              "loop_16": "Output 16 receiver returns on input (0 = none)",
+              "buttons_16": "Output 16 player buttons",
+              "resolution_16": "Output 16 resolution",
+              "usb_16": "Output 16 pair USB"
+            },
+            "data_description": {
+              "resolution_15": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_15": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it.",
+              "resolution_16": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_16": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it."
+            }
+          },
+          "card_49": {
+            "name": "{card_49}",
+            "data": {
+              "enabled_17": "Output 17 enabled",
+              "output_17": "Output 17 name",
+              "address_17": "Output 17 TV HDMI socket",
+              "loop_17": "Output 17 receiver returns on input (0 = none)",
+              "buttons_17": "Output 17 player buttons",
+              "resolution_17": "Output 17 resolution",
+              "usb_17": "Output 17 pair USB",
+              "enabled_18": "Output 18 enabled",
+              "output_18": "Output 18 name",
+              "address_18": "Output 18 TV HDMI socket",
+              "loop_18": "Output 18 receiver returns on input (0 = none)",
+              "buttons_18": "Output 18 player buttons",
+              "resolution_18": "Output 18 resolution",
+              "usb_18": "Output 18 pair USB"
+            },
+            "data_description": {
+              "resolution_17": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_17": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it.",
+              "resolution_18": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_18": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it."
+            }
+          },
+          "card_51": {
+            "name": "{card_51}",
+            "data": {
+              "enabled_19": "Output 19 enabled",
+              "output_19": "Output 19 name",
+              "address_19": "Output 19 TV HDMI socket",
+              "loop_19": "Output 19 receiver returns on input (0 = none)",
+              "buttons_19": "Output 19 player buttons",
+              "resolution_19": "Output 19 resolution",
+              "usb_19": "Output 19 pair USB",
+              "enabled_20": "Output 20 enabled",
+              "output_20": "Output 20 name",
+              "address_20": "Output 20 TV HDMI socket",
+              "loop_20": "Output 20 receiver returns on input (0 = none)",
+              "buttons_20": "Output 20 player buttons",
+              "resolution_20": "Output 20 resolution",
+              "usb_20": "Output 20 pair USB"
+            },
+            "data_description": {
+              "resolution_19": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_19": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it.",
+              "resolution_20": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_20": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it."
+            }
+          },
+          "card_53": {
+            "name": "{card_53}",
+            "data": {
+              "enabled_21": "Output 21 enabled",
+              "output_21": "Output 21 name",
+              "address_21": "Output 21 TV HDMI socket",
+              "loop_21": "Output 21 receiver returns on input (0 = none)",
+              "buttons_21": "Output 21 player buttons",
+              "resolution_21": "Output 21 resolution",
+              "usb_21": "Output 21 pair USB",
+              "enabled_22": "Output 22 enabled",
+              "output_22": "Output 22 name",
+              "address_22": "Output 22 TV HDMI socket",
+              "loop_22": "Output 22 receiver returns on input (0 = none)",
+              "buttons_22": "Output 22 player buttons",
+              "resolution_22": "Output 22 resolution",
+              "usb_22": "Output 22 pair USB"
+            },
+            "data_description": {
+              "resolution_21": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_21": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it.",
+              "resolution_22": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_22": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it."
+            }
+          },
+          "card_55": {
+            "name": "{card_55}",
+            "data": {
+              "enabled_23": "Output 23 enabled",
+              "output_23": "Output 23 name",
+              "address_23": "Output 23 TV HDMI socket",
+              "loop_23": "Output 23 receiver returns on input (0 = none)",
+              "buttons_23": "Output 23 player buttons",
+              "resolution_23": "Output 23 resolution",
+              "usb_23": "Output 23 pair USB",
+              "enabled_24": "Output 24 enabled",
+              "output_24": "Output 24 name",
+              "address_24": "Output 24 TV HDMI socket",
+              "loop_24": "Output 24 receiver returns on input (0 = none)",
+              "buttons_24": "Output 24 player buttons",
+              "resolution_24": "Output 24 resolution",
+              "usb_24": "Output 24 pair USB"
+            },
+            "data_description": {
+              "resolution_23": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_23": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it.",
+              "resolution_24": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_24": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it."
+            }
+          },
+          "card_57": {
+            "name": "{card_57}",
+            "data": {
+              "enabled_25": "Output 25 enabled",
+              "output_25": "Output 25 name",
+              "address_25": "Output 25 TV HDMI socket",
+              "loop_25": "Output 25 receiver returns on input (0 = none)",
+              "buttons_25": "Output 25 player buttons",
+              "resolution_25": "Output 25 resolution",
+              "usb_25": "Output 25 pair USB",
+              "enabled_26": "Output 26 enabled",
+              "output_26": "Output 26 name",
+              "address_26": "Output 26 TV HDMI socket",
+              "loop_26": "Output 26 receiver returns on input (0 = none)",
+              "buttons_26": "Output 26 player buttons",
+              "resolution_26": "Output 26 resolution",
+              "usb_26": "Output 26 pair USB"
+            },
+            "data_description": {
+              "resolution_25": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_25": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it.",
+              "resolution_26": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_26": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it."
+            }
+          },
+          "card_59": {
+            "name": "{card_59}",
+            "data": {
+              "enabled_27": "Output 27 enabled",
+              "output_27": "Output 27 name",
+              "address_27": "Output 27 TV HDMI socket",
+              "loop_27": "Output 27 receiver returns on input (0 = none)",
+              "buttons_27": "Output 27 player buttons",
+              "resolution_27": "Output 27 resolution",
+              "usb_27": "Output 27 pair USB",
+              "enabled_28": "Output 28 enabled",
+              "output_28": "Output 28 name",
+              "address_28": "Output 28 TV HDMI socket",
+              "loop_28": "Output 28 receiver returns on input (0 = none)",
+              "buttons_28": "Output 28 player buttons",
+              "resolution_28": "Output 28 resolution",
+              "usb_28": "Output 28 pair USB"
+            },
+            "data_description": {
+              "resolution_27": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_27": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it.",
+              "resolution_28": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_28": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it."
+            }
+          },
+          "card_61": {
+            "name": "{card_61}",
+            "data": {
+              "enabled_29": "Output 29 enabled",
+              "output_29": "Output 29 name",
+              "address_29": "Output 29 TV HDMI socket",
+              "loop_29": "Output 29 receiver returns on input (0 = none)",
+              "buttons_29": "Output 29 player buttons",
+              "resolution_29": "Output 29 resolution",
+              "usb_29": "Output 29 pair USB",
+              "enabled_30": "Output 30 enabled",
+              "output_30": "Output 30 name",
+              "address_30": "Output 30 TV HDMI socket",
+              "loop_30": "Output 30 receiver returns on input (0 = none)",
+              "buttons_30": "Output 30 player buttons",
+              "resolution_30": "Output 30 resolution",
+              "usb_30": "Output 30 pair USB"
+            },
+            "data_description": {
+              "resolution_29": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_29": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it.",
+              "resolution_30": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_30": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it."
+            }
+          },
+          "card_63": {
+            "name": "{card_63}",
+            "data": {
+              "enabled_31": "Output 31 enabled",
+              "output_31": "Output 31 name",
+              "address_31": "Output 31 TV HDMI socket",
+              "loop_31": "Output 31 receiver returns on input (0 = none)",
+              "buttons_31": "Output 31 player buttons",
+              "resolution_31": "Output 31 resolution",
+              "usb_31": "Output 31 pair USB",
+              "enabled_32": "Output 32 enabled",
+              "output_32": "Output 32 name",
+              "address_32": "Output 32 TV HDMI socket",
+              "loop_32": "Output 32 receiver returns on input (0 = none)",
+              "buttons_32": "Output 32 player buttons",
+              "resolution_32": "Output 32 resolution",
+              "usb_32": "Output 32 pair USB"
+            },
+            "data_description": {
+              "resolution_31": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_31": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it.",
+              "resolution_32": "What the matrix sends to this screen, whatever the source sends. Choose a lower one if the screen stays black or says out of range, such as an older monitor on a VGA adapter.",
+              "usb_32": "The card its keyboard is on, through a wall plate or receiver. It is disconnected for sources without Use USB. If outputs share one, the output switched last gets it."
+            }
+          }
+        },
+        "data": {
+          "poll_seconds": "Ask TVs for power status every (seconds, 0 = never)"
+        }
+      },
+      "rooms": {
+        "title": "Rooms",
+        "description": "A room gets one media player that turns its devices on and off, picks sources by name, and sets the volume on its receiver. Pick a room to see what it does, or add one.",
+        "data": {
+          "room": "Room"
+        }
+      },
+      "room": {
+        "title": "{room}",
+        "description": "Sources are routed to the room's output. The receiver (optional) is turned on with the room and sets its volume, such as a Denon zone. Also turn on: other outputs, such as a TV behind the receiver; you pick what each one shows next.",
+        "data": {
+          "name": "Room name",
+          "output": "Matrix output for its sources",
+          "receiver": "Receiver (power and volume)",
+          "displays": "Also turn on"
+        }
+      },
+      "room_receiver": {
+        "title": "{room}",
+        "description": "Which input of {receiver} the matrix output is plugged into (leave empty to leave the input alone), and which of its sound modes the room offers. On Denons the sound mode belongs to the main zone: leave them all unticked for a zone 2 room, or it changes the main zone's mode.",
+        "data": {
+          "receiver_source": "Receiver input",
+          "sound_modes": "Sound modes to offer"
+        }
+      },
+      "room_displays": {
+        "title": "{room}",
+        "description": "What each extra output shows when the room turns on. A TV behind a receiver usually shows the receiver's own HDMI output coming back into the matrix. Any output that does is also offered \"direct video\": each video source is listed twice, via receiver, and direct video, which sends the sound to the receiver and the picture straight to that output.",
+        "data": {
+          "display_1": "Output 1 shows",
+          "display_2": "Output 2 shows",
+          "display_3": "Output 3 shows",
+          "display_4": "Output 4 shows",
+          "display_5": "Output 5 shows",
+          "display_6": "Output 6 shows",
+          "display_7": "Output 7 shows",
+          "display_8": "Output 8 shows",
+          "display_9": "Output 9 shows",
+          "display_10": "Output 10 shows",
+          "display_11": "Output 11 shows",
+          "display_12": "Output 12 shows",
+          "display_13": "Output 13 shows",
+          "display_14": "Output 14 shows",
+          "display_15": "Output 15 shows",
+          "display_16": "Output 16 shows",
+          "display_17": "Output 17 shows",
+          "display_18": "Output 18 shows",
+          "display_19": "Output 19 shows",
+          "display_20": "Output 20 shows",
+          "display_21": "Output 21 shows",
+          "display_22": "Output 22 shows",
+          "display_23": "Output 23 shows",
+          "display_24": "Output 24 shows",
+          "display_25": "Output 25 shows",
+          "display_26": "Output 26 shows",
+          "display_27": "Output 27 shows",
+          "display_28": "Output 28 shows",
+          "display_29": "Output 29 shows",
+          "display_30": "Output 30 shows",
+          "display_31": "Output 31 shows",
+          "display_32": "Output 32 shows"
+        }
+      },
+      "room_view": {
+        "title": "{room}",
+        "description": "{summary}",
+        "menu_options": {
+          "room": "Change settings",
+          "room_delete": "Delete this room",
+          "rooms": "Back to rooms"
+        }
+      },
+      "room_review": {
+        "title": "{room}: check before keeping",
+        "description": "{summary}",
+        "menu_options": {
+          "room_keep": "Keep these settings",
+          "room": "Change something",
+          "rooms": "Discard the changes"
+        }
+      },
+      "health": {
+        "title": "Health check",
+        "description": "Every 5 minutes, Home Assistant asks the matrix for its cards and checks that each one really answers on the network. A card can drop off it while its picture still works, and then USB stops. You get a notice in Repairs if the matrix or a card stays silent for a few minutes. It only looks; it changes nothing. Leave the address empty to turn it off.",
+        "data": {
+          "address": "Matrix IP address"
+        }
+      }
+    },
+    "error": {
+      "duplicate_names": "Each enabled input needs a different name.",
+      "bad_address": "One of the TV HDMI sockets isn't valid. Use an HDMI number such as 2, or an address such as 1.2.0.0.",
+      "bad_loop": "The receiver input must be a matrix input number from 1 to 32, or 0 for none.",
+      "no_name": "Give the room a name.",
+      "duplicate_room": "There is already a room with that name.",
+      "no_matrix": "No Crestron DM matrix answered at that address. Check the address and that the matrix is on."
+    },
+    "abort": {
+      "not_described": "The matrix hasn't described its cards yet. Load the matching program on the RMC3 and give it a minute to connect, then open these settings again."
+    }
+  },
+  "services": {
+    "send_cec": {
+      "name": "Send CEC frame",
+      "description": "Sends a raw CEC frame to the display on an output or the source on an input.",
+      "fields": {
+        "output": {
+          "name": "Output",
+          "description": "Matrix output number (1-32)."
+        },
+        "input": {
+          "name": "Input",
+          "description": "Matrix input number. Use this or Output, not both."
+        },
+        "data": {
+          "name": "Data",
+          "description": "Frame in hex, including the header byte. Example: 40:04 turns a TV on."
+        }
+      }
+    },
+    "send_key": {
+      "name": "Send CEC key",
+      "description": "Presses a remote-control key on the display on an output or the source on an input.",
+      "fields": {
+        "output": {
+          "name": "Output",
+          "description": "Matrix output number (1-32)."
+        },
+        "input": {
+          "name": "Input",
+          "description": "Matrix input number. Use this or Output, not both."
+        },
+        "key": {
+          "name": "Key",
+          "description": "Key to press."
+        },
+        "repeat": {
+          "name": "Repeat",
+          "description": "Number of presses."
+        }
+      }
+    }
+  },
+  "issues": {
+    "matrix_offline": {
+      "title": "Crestron matrix not answering on the network",
+      "description": "The matrix ({address}) hasn't answered several checks in a row.\n\nCheck that it is powered, that its network port isn't blocked (for example by a switch's loop protection), and that its address hasn't changed (Health check in the integration's settings). This notice goes away when it answers."
+    },
+    "cards_offline": {
+      "title": "Crestron matrix cards dropped off the network",
+      "description": "These haven't answered several checks in a row:\n\n{cards}\n\n{effect} Their picture and sound may still work.\n\nIf it's a wall plate or receiver, check its power and cable. If it's a card, restarting the matrix brings it back (all picture and sound stop for about two minutes). This notice goes away when they answer."
+    },
+    "rmc3_not_connected": {
+      "title": "Crestron RMC3 not connected",
+      "description": "The RMC3 hasn't connected to Home Assistant (port {port}) for 10 minutes, so the matrix, its CEC devices and the rooms can't be controlled.\n\nCheck that the RMC3 is powered and on the network and that its program is running. It connects by itself, and this notice goes away when it does."
+    },
+    "matrix_not_responding": {
+      "title": "Crestron matrix not responding",
+      "description": "The RMC3 is connected, but the matrix behind it didn't take a route change, even after a second try. Routing and CEC (turning TVs and receivers on and off) won't work until it answers again.\n\nCheck that the matrix is powered and on the network, and that its network port isn't blocked (for example by a switch's loop protection). This notice goes away as soon as the matrix answers."
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "domain": "crestron_matrix",
+  "name": "Crestron DM Matrix",
+  "codeowners": [
+    "@retr0sp3kt"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/retr0sp3kt/crestron-dm-matrix",
+  "integration_type": "hub",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/retr0sp3kt/crestron-dm-matrix/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "2.10.2"
+}

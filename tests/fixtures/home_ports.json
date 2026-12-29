@@ -1,0 +1,311 @@
+{
+ "system": "v=1;matrix=DM-MD32x32;inputs=32;outputs=32",
+ "in": {
+  "1": {
+   "sym": 743,
+   "model": "DMC-4K-C",
+   "card": 1,
+   "cec": [
+    "I1802",
+    "O1803"
+   ],
+   "features": [
+    "online",
+    "cec",
+    "usbkeys"
+   ],
+   "text": "v=1;model=DMC-4K-C;card=1;online;cec;usbkeys"
+  },
+  "2": {
+   "sym": 751,
+   "model": "DMC-4K-C",
+   "card": 2,
+   "cec": [
+    "I1802",
+    "O1803"
+   ],
+   "features": [
+    "online",
+    "cec",
+    "usbkeys"
+   ],
+   "text": "v=1;model=DMC-4K-C;card=2;online;cec;usbkeys"
+  },
+  "3": {
+   "sym": 759,
+   "model": "DMC-4K-C",
+   "card": 3,
+   "cec": [
+    "I1802",
+    "O1803"
+   ],
+   "features": [
+    "online",
+    "cec",
+    "usbkeys"
+   ],
+   "text": "v=1;model=DMC-4K-C;card=3;online;cec;usbkeys"
+  },
+  "4": {
+   "sym": 767,
+   "model": "DMC-4K-C",
+   "card": 4,
+   "cec": [
+    "I1802",
+    "O1803"
+   ],
+   "features": [
+    "online",
+    "cec",
+    "usbkeys"
+   ],
+   "text": "v=1;model=DMC-4K-C;card=4;online;cec;usbkeys"
+  },
+  "5": {
+   "sym": 775,
+   "model": "DMC-4K-C",
+   "card": 5,
+   "cec": [
+    "I1802",
+    "O1803"
+   ],
+   "features": [
+    "online",
+    "cec",
+    "usbkeys"
+   ],
+   "text": "v=1;model=DMC-4K-C;card=5;online;cec;usbkeys"
+  },
+  "6": {
+   "sym": 783,
+   "model": "DMC-4K-C",
+   "card": 6,
+   "cec": [
+    "I1802",
+    "O1803"
+   ],
+   "features": [
+    "online",
+    "cec",
+    "usbkeys"
+   ],
+   "text": "v=1;model=DMC-4K-C;card=6;online;cec;usbkeys"
+  },
+  "7": {
+   "sym": 791,
+   "model": "DMC-SDI",
+   "card": 7,
+   "features": [
+    "online"
+   ],
+   "text": "v=1;model=DMC-SDI;card=7;online"
+  },
+  "8": {
+   "sym": 796,
+   "model": "DMC-SDI",
+   "card": 8,
+   "features": [
+    "online"
+   ],
+   "text": "v=1;model=DMC-SDI;card=8;online"
+  },
+  "9": {
+   "sym": 801,
+   "model": "DMC-4K-HD",
+   "card": 9,
+   "cec": [
+    "I1802",
+    "O1803"
+   ],
+   "features": [
+    "online",
+    "cec",
+    "usbpc"
+   ],
+   "text": "v=1;model=DMC-4K-HD;card=9;online;cec;usbpc"
+  },
+  "10": {
+   "sym": 807,
+   "model": "DMC-4K-HD",
+   "card": 10,
+   "cec": [
+    "I1802",
+    "O1803"
+   ],
+   "features": [
+    "online",
+    "cec",
+    "usbpc"
+   ],
+   "text": "v=1;model=DMC-4K-HD;card=10;online;cec;usbpc"
+  },
+  "11": {
+   "sym": 813,
+   "model": "DMC-4K-HD",
+   "card": 11,
+   "cec": [
+    "I1802",
+    "O1803"
+   ],
+   "features": [
+    "online",
+    "cec",
+    "usbpc"
+   ],
+   "text": "v=1;model=DMC-4K-HD;card=11;online;cec;usbpc"
+  },
+  "12": {
+   "sym": 819,
+   "model": "DMC-4K-HD",
+   "card": 12,
+   "cec": [
+    "I1802",
+    "O1803"
+   ],
+   "features": [
+    "online",
+    "cec",
+    "usbpc"
+   ],
+   "text": "v=1;model=DMC-4K-HD;card=12;online;cec;usbpc"
+  },
+  "13": {
+   "sym": 825,
+   "model": "DMC-VID-BNC",
+   "card": 13,
+   "features": [
+    "online",
+    "freerun"
+   ],
+   "text": "v=1;model=DMC-VID-BNC;card=13;online;freerun"
+  }
+ },
+ "out": {
+  "1": {
+   "sym": 830,
+   "model": "DMC-4K-HDO",
+   "card": 33,
+   "cec": [
+    "I1465",
+    "O1466"
+   ],
+   "features": [
+    "online",
+    "cec",
+    "level",
+    "scaler"
+   ],
+   "text": "v=1;model=DMC-4K-HDO;card=33;online;cec;level;scaler"
+  },
+  "2": {
+   "sym": 834,
+   "model": "DMC-4K-HDO",
+   "card": 33,
+   "cec": [
+    "I1465",
+    "O1466"
+   ],
+   "features": [
+    "online",
+    "cec",
+    "level",
+    "scaler"
+   ],
+   "text": "v=1;model=DMC-4K-HDO;card=33;online;cec;level;scaler"
+  },
+  "3": {
+   "sym": 840,
+   "model": "DMC-4K-HDO",
+   "card": 35,
+   "cec": [
+    "I1465",
+    "O1466"
+   ],
+   "features": [
+    "online",
+    "cec",
+    "level",
+    "scaler"
+   ],
+   "text": "v=1;model=DMC-4K-HDO;card=35;online;cec;level;scaler"
+  },
+  "4": {
+   "sym": 844,
+   "model": "DMC-4K-HDO",
+   "card": 35,
+   "cec": [
+    "I1465",
+    "O1466"
+   ],
+   "features": [
+    "online",
+    "cec",
+    "level",
+    "scaler"
+   ],
+   "text": "v=1;model=DMC-4K-HDO;card=35;online;cec;level;scaler"
+  },
+  "5": {
+   "sym": 850,
+   "model": "DMC-4K-HDO",
+   "card": 37,
+   "cec": [
+    "I1465",
+    "O1466"
+   ],
+   "features": [
+    "online",
+    "cec",
+    "level",
+    "scaler"
+   ],
+   "text": "v=1;model=DMC-4K-HDO;card=37;online;cec;level;scaler"
+  },
+  "6": {
+   "sym": 854,
+   "model": "DMC-4K-HDO",
+   "card": 37,
+   "cec": [
+    "I1465",
+    "O1466"
+   ],
+   "features": [
+    "online",
+    "cec",
+    "level",
+    "scaler"
+   ],
+   "text": "v=1;model=DMC-4K-HDO;card=37;online;cec;level;scaler"
+  },
+  "7": {
+   "sym": 860,
+   "model": "DMC-4K-CO-HD",
+   "card": 39,
+   "cec": [
+    "I1937",
+    "O1938"
+   ],
+   "features": [
+    "online",
+    "cec",
+    "usbkeys"
+   ],
+   "text": "v=1;model=DMC-4K-CO-HD;card=39;online;cec;usbkeys"
+  },
+  "8": {
+   "sym": 866,
+   "model": "DMC-4K-CO-HD",
+   "card": 39,
+   "cec": [
+    "I1437",
+    "O1438"
+   ],
+   "features": [
+    "online",
+    "cec",
+    "usbkeys"
+   ],
+   "text": "v=1;model=DMC-4K-CO-HD;card=39;online;cec;usbkeys"
+  }
+ }
+}

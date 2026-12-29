@@ -1,0 +1,84 @@
+send_cec:
+  fields:
+    output:
+      selector:
+        number:
+          min: 1
+          max: 32
+          mode: box
+    input:
+      selector:
+        number:
+          min: 1
+          max: 32
+          mode: box
+    data:
+      required: true
+      example: "40:04"
+      selector:
+        text:
+send_key:
+  fields:
+    output:
+      selector:
+        number:
+          min: 1
+          max: 32
+          mode: box
+    input:
+      selector:
+        number:
+          min: 1
+          max: 32
+          mode: box
+    key:
+      required: true
+      selector:
+        select:
+          mode: dropdown
+          options:
+            - "select"
+            - "up"
+            - "down"
+            - "left"
+            - "right"
+            - "root_menu"
+            - "setup_menu"
+            - "contents_menu"
+            - "back"
+            - "0"
+            - "1"
+            - "2"
+            - "3"
+            - "4"
+            - "5"
+            - "6"
+            - "7"
+            - "8"
+            - "9"
+            - "channel_up"
+            - "channel_down"
+            - "input_select"
+            - "info"
+            - "power"
+            - "volume_up"
+            - "volume_down"
+            - "mute"
+            - "play"
+            - "stop"
+            - "pause"
+            - "rewind"
+            - "fast_forward"
+            - "next"
+            - "previous"
+            - "guide"
+            - "power_toggle"
+            - "power_off"
+            - "power_on"
+    repeat:
+      default: 1
+      selector:
+        number:
+          min: 1
+          max: 50
+          mode: box
