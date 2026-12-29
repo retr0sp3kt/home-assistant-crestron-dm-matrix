@@ -25,7 +25,7 @@ the program tells Home Assistant which cards the matrix has, and only what those
 
 ## Install
 
-1. In Home Assistant's Marketplace (formerly HACS), add `https://github.com/retr0sp3kt/crestron-dm-matrix` as a
+1. In Home Assistant's Marketplace (formerly HACS), add `https://github.com/retr0sp3kt/home-assistant-crestron-dm-matrix` as a
    custom repository of type **Integration**, then download **Crestron DM Matrix**.
 2. Restart Home Assistant.
 3. Go to **Settings > Devices & services > Add integration** and pick **Crestron DM Matrix**.
